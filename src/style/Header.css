@@ -1,0 +1,77 @@
+.header{
+  display: flex;
+  grid-template-columns: 1fr 1.2fr 1fr;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+
+  padding: 16px 18px;
+  border-radius: 18px;
+
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.14);
+  backdrop-filter: blur(10px);
+}
+/* Ortadaki alan */
+.header__center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header__left h1{
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 0.2px;
+}
+
+.header__left p{
+  margin: 6px 0 0;
+  opacity: .85;
+  font-size: 13px;
+}
+
+/* sağ taraf istatistik kutuları */
+.header__stats{
+  display: grid;
+  grid-auto-flow: column;
+  gap: 10px;
+  align-items: center;
+}
+
+.stat{
+  padding: 10px 12px;
+  border-radius: 12px;
+  min-width: 72px;
+  text-align: center;
+
+  background: rgba(0,0,0,0.18);
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.stat__label{
+  display: block;
+  font-size: 11px;
+  opacity: .75;
+}
+
+.stat__value{
+  display: block;
+  font-weight: 700;
+  font-size: 14px;
+  margin-top: 2px;
+}
+/* status badge */
+.badge{
+  padding: 6px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .3px;
+  border: 1px solid rgba(255,255,255,0.16);
+  background: rgba(255,255,255,0.08);
+}
+
+.badge--idle{ color: var(--accent1); }
+.badge--running{ color: var(--warn); }
+.badge--finished{ color: var(--good); }
